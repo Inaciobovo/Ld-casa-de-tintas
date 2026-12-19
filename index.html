@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b4e">
+  <meta name="description" content="LD Casa de Tintas em Mairinque - SP. Encontre tintas, produtos e acessórios para transformar seus ambientes.">
+  <title>LD Casa de Tintas | Mairinque - SP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#102b4e;--blue:#1769aa;--orange:#f47b20;--ink:#172333;--muted:#687789;--cream:#f7f8fa;--line:#e7ebf0;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{background:var(--navy);color:#dce8f5;font-size:13px}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:10px 0}.topbar strong{color:#fff}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:12px;font-family:Manrope,sans-serif;font-weight:800;color:var(--navy);font-size:18px}.brand img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:1px solid #edf0f4}.links{display:flex;align-items:center;gap:30px;font-weight:600;font-size:14px;color:#435166}.links a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:999px;background:var(--orange);color:#fff;font-weight:800;font-size:14px;box-shadow:0 9px 22px #f47b2030;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(.97)}.btn.blue{background:var(--blue);box-shadow:0 9px 22px #1769aa25}.menu{display:none;background:none;border:0;font-size:26px;color:var(--navy)}
+    .hero{padding:68px 0 76px;background:radial-gradient(circle at 82% 18%,#eaf4ff 0,transparent 30%),linear-gradient(180deg,#fbfcfe,#fff)}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:56px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:800;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:3px;background:var(--orange);border-radius:4px}.hero h1{font:800 clamp(38px,5vw,62px)/1.08 Manrope,sans-serif;letter-spacing:-2.5px;color:var(--navy);margin:18px 0}.hero h1 span{color:var(--orange)}.hero p{font-size:17px;line-height:1.8;color:var(--muted);max-width:510px;margin:0 0 27px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.rating{display:flex;align-items:center;gap:12px;margin-top:30px;color:#667488;font-size:13px}.stars{color:#f5ae25;letter-spacing:2px;font-size:18px}.rating strong{color:var(--navy)}.hero-visual{position:relative}.hero-photo{width:100%;height:440px;object-fit:cover;border-radius:28px;box-shadow:0 25px 65px #102b4e22}.floating-card{position:absolute;left:-26px;bottom:26px;background:#fff;padding:16px 19px;border-radius:17px;box-shadow:0 14px 40px #102b4e20;display:flex;align-items:center;gap:12px}.paint-dot{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,#f47b20 0 33%,#1769aa 33% 66%,#f5c342 66%);}.floating-card b{display:block;color:var(--navy);font-size:14px}.floating-card small{color:var(--muted);font-size:12px}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:#526175;font-size:14px}.trust-item b{display:block;color:var(--navy);font-size:15px}.trust-icon{width:42px;height:42px;border-radius:13px;background:#edf5fc;color:var(--blue);display:grid;place-items:center;font-size:20px}
+    section{padding:82px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head .eyebrow{justify-content:center}.section-head h2{font:800 clamp(29px,4vw,42px)/1.15 Manrope,sans-serif;color:var(--navy);letter-spacing:-1.3px;margin:14px 0}.section-head p{color:var(--muted);line-height:1.7;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{padding:27px;border:1px solid var(--line);border-radius:20px;background:#fff;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #102b4e12}.card-icon{width:52px;height:52px;border-radius:16px;background:#fff1e6;color:var(--orange);display:grid;place-items:center;font-size:25px;margin-bottom:19px}.card:nth-child(2) .card-icon{background:#eaf4ff;color:var(--blue)}.card:nth-child(3) .card-icon{background:#fff8df;color:#d99a12}.card h3{font:800 18px Manrope,sans-serif;color:var(--navy);margin:0 0 9px}.card p{font-size:14px;line-height:1.7;color:var(--muted);margin:0}
+    .about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center}.about-img{width:100%;height:390px;object-fit:cover;border-radius:24px}.about-copy h2{font:800 clamp(30px,4vw,42px)/1.15 Manrope,sans-serif;color:var(--navy);letter-spacing:-1.3px;margin:15px 0}.about-copy p{color:var(--muted);line-height:1.8}.checks{display:grid;gap:13px;margin:24px 0}.checks div{display:flex;gap:10px;align-items:center;font-weight:700;color:#405168;font-size:14px}.check{width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:#e7f5ed;color:#22965b;font-size:13px}
+    .social-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:18px}.social-grid img{width:100%;height:300px;object-fit:cover;border-radius:18px}.social-note{background:var(--navy);color:#fff;border-radius:18px;padding:26px;display:flex;flex-direction:column;justify-content:space-between}.social-note h3{font:800 25px/1.2 Manrope;margin:0}.social-note p{color:#c7d5e5;line-height:1.7;font-size:14px}.social-note a{color:#fff;font-weight:800;font-size:14px}
+    .contact{background:linear-gradient(135deg,#102b4e,#174a78);color:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.contact h2{font:800 clamp(30px,4vw,43px)/1.12 Manrope;letter-spacing:-1px;margin:14px 0}.contact p{color:#d1dfed;line-height:1.8}.contact .eyebrow{color:#ffb36e}.contact .eyebrow:before{background:#ffb36e}.contact-box{background:#fff;color:var(--ink);padding:27px;border-radius:20px;display:grid;gap:19px}.detail{display:flex;gap:14px;align-items:flex-start}.detail .ico{width:42px;height:42px;border-radius:13px;background:#edf5fc;color:var(--blue);display:grid;place-items:center;flex-shrink:0}.detail b{display:block;color:var(--navy);margin-bottom:4px}.detail span{font-size:14px;color:var(--muted);line-height:1.5}.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+    footer{background:#0b2039;color:#b9c8d9;padding:25px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:18px;align-items:center}.footer-brand{color:#fff;font-weight:800}.float-instagram{position:fixed;right:22px;bottom:22px;z-index:9;width:55px;height:55px;border-radius:50%;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:#fff;display:grid;place-items:center;font-size:24px;box-shadow:0 10px 25px #0003}
+    @media(max-width:850px){.links{display:none;position:absolute;top:82px;left:0;right:0;background:#fff;padding:22px;width:100%;border-bottom:1px solid var(--line);flex-direction:column;gap:20px}.links.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:34px}.hero{padding:48px 0 58px}.hero-visual{max-width:650px}.hero-photo{height:370px}.floating-card{left:12px}.trust-grid{grid-template-columns:1fr;gap:15px}.trust-item{justify-content:flex-start}.cards{grid-template-columns:1fr}.social-grid{grid-template-columns:1fr 1fr}.social-note{grid-column:1/-1;min-height:220px}.about-img{height:320px}section{padding:65px 0}}
+    @media(max-width:520px){.wrap{width:min(100% - 32px,1160px)}.topbar .wrap{justify-content:center;text-align:center}.topbar .wrap span:last-child{display:none}.brand{font-size:15px}.brand img{width:49px;height:49px}.hero h1{letter-spacing:-1.6px}.hero p{font-size:15px}.hero-photo{height:300px;border-radius:20px}.hero-actions .btn{width:100%}.rating{align-items:flex-start}.social-grid{grid-template-columns:1fr}.social-grid img{height:260px}.social-note{grid-column:auto}.footer-row{flex-direction:column;text-align:center}.contact-box{padding:21px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>📍 <strong>Mairinque – SP</strong> · Av. Brasil | Japão, 999</span><span>Seu projeto começa com a cor certa.</span></div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#inicio"><img src="assets/logo.webp" alt="Logo LD Casa de Tintas"><span>LD CASA DE TINTAS</span></a>
+    <nav class="links" id="navLinks"><a href="#inicio">Início</a><a href="#solucoes">O que você encontra</a><a href="#sobre">A loja</a><a href="#instagram">Instagram</a><a href="#contato">Contato</a></nav>
+    <a class="btn" href="https://www.instagram.com/ldcasadetintas/" target="_blank" rel="noopener">Fale com a gente ↗</a>
+    <button class="menu" aria-label="Abrir menu" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+  </div></header>
+
+  <main>
+    <section class="hero" id="inicio"><div class="wrap hero-grid">
+      <div><span class="eyebrow">A sua casa merece essa transformação</span>
+        <h1>A cor certa muda <span>tudo.</span></h1>
+        <p>Na LD Casa de Tintas, você encontra opções para dar vida às suas ideias e deixar cada ambiente com a sua personalidade. Conte com a nossa loja para o próximo projeto!</p>
+        <div class="hero-actions"><a class="btn" href="#contato">Encontre a nossa loja <span>→</span></a><a class="btn blue" href="https://www.instagram.com/ldcasadetintas/" target="_blank" rel="noopener">Ver Instagram ↗</a></div>
+        <div class="rating"><span class="stars">★★★★★</span><span><strong>4,9/5</strong> no Google<br>126 avaliações de clientes</span></div>
+      </div>
+      <div class="hero-visual"><img class="hero-photo" src="assets/fachada.webp" alt="Fachada da LD Casa de Tintas em Mairinque"><div class="floating-card"><div class="paint-dot"></div><div><b>Inspire. Escolha. Transforme.</b><small>Seu projeto começa aqui.</small></div></div></div>
+    </div></section>
+
+    <div class="trust"><div class="wrap trust-grid">
+      <div class="trust-item"><span class="trust-icon">★</span><span><b>Avaliação 4,9 no Google</b>126 opiniões de clientes</span></div>
+      <div class="trust-item"><span class="trust-icon">🎨</span><span><b>Um mundo de possibilidades</b>Cores e soluções para pintar</span></div>
+      <div class="trust-item"><span class="trust-icon">📍</span><span><b>Estamos em Mairinque</b>Venha conhecer nossa loja</span></div>
+    </div></div>
+
+    <section id="solucoes"><div class="wrap">
+      <div class="section-head"><span class="eyebrow">Tudo para o seu projeto</span><h2>Do primeiro plano à última demão.</h2><p>Seja para renovar um cantinho ou transformar um ambiente inteiro, venha conhecer as opções da LD Casa de Tintas.</p></div>
+      <div class="cards">
+        <article class="card"><div class="card-icon">🎨</div><h3>Tintas e cores</h3><p>Explore possibilidades de cores e encontre a combinação que combina com o seu espaço.</p></article>
+        <article class="card"><div class="card-icon">🖌️</div><h3>Acessórios para pintura</h3><p>Confira produtos e acessórios que ajudam a preparar e realizar o seu trabalho de pintura.</p></article>
+        <article class="card"><div class="card-icon">✨</div><h3>Inspiração para renovar</h3><p>Traga sua ideia, conheça as opções da loja e dê o próximo passo na transformação do seu ambiente.</p></article>
+      </div>
+    </div></section>
+
+    <section class="about" id="sobre"><div class="wrap about-grid">
+      <img class="about-img" src="assets/produtos.webp" alt="Variedade de produtos nas prateleiras da loja">
+      <div class="about-copy"><span class="eyebrow">Conheça a LD</span><h2>Mais cor para os seus planos. Mais vida para os seus espaços.</h2>
+        <p>A LD Casa de Tintas está em Mairinque para ajudar você a tirar seus projetos do papel. Aqui, cada ideia é uma oportunidade de transformar ambientes e criar novos momentos.</p>
+        <div class="checks"><div><span class="check">✓</span> Loja de tintas em Mairinque – SP</div><div><span class="check">✓</span> Produtos para o seu projeto de pintura</div><div><span class="check">✓</span> Atendimento próximo e atencioso</div></div>
+        <a class="btn blue" href="https://www.google.com/maps/search/?api=1&query=LD+Casa+de+Tintas+Av.+Brasil+Jap%C3%A3o+999+Mairinque+SP" target="_blank" rel="noopener">Como chegar ↗</a>
+      </div>
+    </div></section>
+
+    <section id="instagram"><div class="wrap">
+      <div class="section-head"><span class="eyebrow">Acompanhe a loja</span><h2>Inspiração que vem do dia a dia.</h2><p>Siga a LD Casa de Tintas no Instagram e fique por dentro das novidades, ideias e conteúdos da loja.</p></div>
+      <div class="social-grid"><img src="assets/equipe.webp" alt="Conteúdo da equipe da LD Casa de Tintas"><img src="assets/instagram-post.webp" alt="Publicação promocional compartilhada no Instagram da loja"><div class="social-note"><div><h3>Vamos colorir novas ideias?</h3><p>Visite nosso Instagram e acompanhe de perto tudo o que acontece na LD Casa de Tintas.</p></div><a href="https://www.instagram.com/ldcasadetintas/" target="_blank" rel="noopener">@ldcasadetintas ↗</a></div></div>
+    </div></section>
+
+    <section class="contact" id="contato"><div class="wrap contact-grid">
+      <div><span class="eyebrow">Venha nos visitar</span><h2>Seu próximo projeto pode começar aqui.</h2><p>Estamos em Mairinque. Passe na loja, conheça nossos produtos e encontre inspiração para transformar seu espaço.</p><div class="contact-actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=LD+Casa+de+Tintas+Av.+Brasil+Jap%C3%A3o+999+Mairinque+SP" target="_blank" rel="noopener">Traçar rota ↗</a><a class="btn blue" href="https://www.instagram.com/ldcasadetintas/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+      <div class="contact-box">
+        <div class="detail"><div class="ico">📍</div><div><b>Endereço</b><span>Av. Brasil | Japão, 999 – Canguerinha<br>Mairinque – SP</span></div></div>
+        <div class="detail"><div class="ico">📷</div><div><b>Instagram</b><span>@ldcasadetintas</span></div></div>
+        <div class="detail"><div class="ico">⭐</div><div><b>Nota no Google</b><span>4,9 estrelas · 126 avaliações</span></div></div>
+        <div class="detail"><div class="ico">🕒</div><div><b>Horário de atendimento</b><span>Consulte os horários atualizados pelo Instagram ou Google.</span></div></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-row"><span class="footer-brand">LD CASA DE TINTAS</span><span>© <span id="year"></span> LD Casa de Tintas. Todos os direitos reservados.</span><span>Mairinque – SP</span></div></footer>
+  <a class="float-instagram" href="https://www.instagram.com/ldcasadetintas/" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+LD CASA DE TINTAS — SITE INSTITUCIONAL
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta "ld_casa_de_tintas_site".
+3. Clique duas vezes em index.html para abrir no navegador.
+
+Para publicar:
+- Envie a pasta inteira para sua hospedagem (mantendo a pasta assets).
+- O arquivo principal é index.html.
+
+Observações:
+- O site foi montado com base nas informações e imagens enviadas.
+- Os botões de contato direcionam para o Instagram e Google Maps, pois não foi fornecido telefone/WhatsApp da loja.
+- Confirme endereço, horário e dados comerciais antes da publicação.
